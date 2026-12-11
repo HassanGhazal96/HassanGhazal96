@@ -16,10 +16,6 @@
   </a>
   <a href="https://nslab.univaq.it/">
     <img src="https://img.shields.io/badge/NSLab-244B78?style=flat-square" alt="NSLab">
-  </a>
-  <a href="https://www.univaq.it/">
-    <img src="https://img.shields.io/badge/University_of_L%27Aquila-454545?style=flat-square" alt="University of L'Aquila">
-  </a>
 </p>
 
 ---
