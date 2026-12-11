@@ -1,93 +1,119 @@
+<h1 align="center">Hassan Ghazal</h1>
 
-# Hassan Ghazal
+<p align="center">
+  <strong>Telecommunications Engineer · Researcher · AI-Driven Networks</strong><br>
+  Networks and Services Laboratory (NSLab)<br>
+  University of L'Aquila, Italy
+</p>
 
-**Telecommunications Engineer | Researcher | AI-Driven Networks**
-
-Networks and Services Laboratory (NSLab)  
-University of L'Aquila, Italy
-
-[LinkedIn](https://www.linkedin.com/in/hassan-ghazal-b95557203) |
-[NSLab](https://nslab.univaq.it/) |
-[University of L'Aquila](https://www.univaq.it/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/hassan-ghazal-b95557203">LinkedIn</a> ·
+  <a href="https://nslab.univaq.it/">NSLab</a> ·
+  <a href="https://www.univaq.it/">University of L'Aquila</a>
+</p>
 
 ---
 
 ## About Me
 
-I am a Telecommunications Engineer, Researcher at NSLab,
-and Master's student in Digital Communication Engineering
-at the University of L'Aquila, Italy.
+I am a Telecommunications Engineer, Researcher at NSLab, and MSc student in Telecommunications Engineering: Advanced Technologies and Services, following the Next Generation Mobile Communications track at the University of L'Aquila, Italy.
 
-My background combines scientific research, university-level
-teaching, ICT network engineering, and software development.
+My background combines scientific research, university-level teaching, ICT network engineering, and scientific software development.
 
-My research focuses on next-generation wireless communications,
-AI-driven networks, distributed communication architectures,
-intelligent network optimization, and resilient connectivity.
-
-I am particularly interested in bridging theoretical research
-with mathematical modeling, intelligent algorithm design,
-scientific computing, and reproducible experimentation.
+My research focuses on next-generation wireless communications (5G/6G), AI-driven networks, distributed and autonomous communication systems, intelligent network optimization, and resilient network architectures. I am particularly interested in bridging theoretical research with mathematical modeling, intelligent algorithm design, and reproducible experimentation.
 
 ## Research Interests
 
-- Next-Generation Wireless Communications (5G/6G)
-- AI-Driven and AI-Native Networks
-- Cell-Free Massive MIMO
-- Distributed and Autonomous Communication Systems
-- Machine Learning and Reinforcement Learning
-- Intelligent Radio Resource Management
-- Network Slicing and QoS-Aware Optimization
-- Network Reliability and Disaster Resilience
-- Wireless Channel Modeling and Signal Processing
-- System-Level Wireless Network Simulation
+| Research Area | Focus |
+|---|---|
+| Next-generation wireless communications | 5G/6G, Cell-Free Massive MIMO |
+| AI-driven and AI-native networks | Machine learning, reinforcement learning, distributed intelligence |
+| Distributed communication systems | Autonomous networks, user-centric architectures |
+| Intelligent resource management | AP clustering, resource scheduling, network optimization |
+| Service-aware networking | Network slicing, eMBB, URLLC, QoS-aware optimization |
+| Reliable and resilient networks | Infrastructure failure, disaster resilience, network reliability |
+| Wireless modeling and simulation | Channel modeling, signal processing, system-level simulation |
+
+## Master's Thesis
+
+### Dynamic AP Clustering in Multi-Slice Cell-Free Massive MIMO Using Distributed Deep Reinforcement Learning
+
+| | |
+|---|---|
+| **Institution** | University of L'Aquila, Italy |
+| **Research Laboratory** | NSLab |
+| **Supervisor** | Alex Piccioni |
+| **Second Supervisor** | Prof. Andrea Marotta |
+| **Co-supervisor** | Roberto Valentini |
+| **Status** | Ongoing |
+| **Experimental Platform** | Custom-developed Dynamic Cell-Free Massive MIMO Simulator |
+
+This research investigates distributed learning-based strategies for dynamically adapting user-centric Access Point (AP) serving clusters to time-varying network conditions, user mobility, and heterogeneous service-specific QoS requirements.
+
+**Research objectives and methodology**
+
+- Develop Distributed Deep Reinforcement Learning (DDRL) strategies for dynamic AP clustering.
+- Investigate adaptive AP cluster size optimization in multi-slice networks.
+- Model heterogeneous eMBB and URLLC service requirements.
+- Design state representations, action spaces, and reward functions for distributed decision-making.
+- Evaluate learning-based clustering strategies in a dynamic system-level simulation environment.
+- Compare adaptive and conventional clustering approaches using time-dependent performance evaluation.
+
+**Performance metrics:** SINR, spectral efficiency, throughput, BLER, fairness, QoS satisfaction, and AP resource utilization.
 
 ## Research Contributions and Recognition
 
 ### ICT-DM 2026 — Best Short Paper Award
 
-Research on Cell-Free Massive MIMO as a resilient radio
-architecture for disaster scenarios.
-
-Recognition received at the International Conference on
-Information and Communication Technologies for Disaster
-Management (ICT-DM 2026).
+Research on Cell-Free Massive MIMO as a resilient radio architecture for disaster scenarios. The research team received Best Short Paper recognition at the International Conference on Information and Communication Technologies for Disaster Management (ICT-DM 2026).
 
 ### IEEE WF-PST 2026
 
-Research on reliability-aware access point clustering
-for disaster-resilient Cell-Free Massive MIMO networks.
+Research on reliability-aware access point clustering for disaster-resilient Cell-Free Massive MIMO networks.
 
 [Conference Programme](https://easychair.org/smart-program/WF-PST26/bytalk-2026-09-23.html)
 
-## Current Research
+## Research Projects
 
 ### Cell-Free Massive MIMO Research Simulator
 
-Development of a modular Python-based system-level
-simulation framework for intelligent and resilient
-next-generation wireless communication networks.
+A modular Python-based system-level simulation framework designed to investigate intelligent, scalable, and resilient next-generation wireless networks.
 
-Research capabilities include:
+| Research Component | Capabilities |
+|---|---|
+| Network simulation | Static and dynamic simulation, user mobility, wireless channel modeling |
+| PHY/MAC evaluation | SINR, spectral efficiency, throughput, BLER |
+| AP clustering | Fixed and adaptive user-centric serving clusters |
+| Radio resource allocation | Full Spatial Reuse and Exclusive allocation modes |
+| Resource scheduling | Conventional schedulers and Multi-Armed Bandit-based optimization |
+| Service-aware optimization | eMBB and URLLC profiles, fairness-aware and QoS-aware scheduling |
+| Network resilience | Infrastructure failure and disaster scenario modeling |
+| Experimentation | Monte Carlo capabilities and comparative performance evaluation |
 
-- Wireless channel modeling and PHY/MAC performance evaluation
-- Static and dynamic network simulation
-- User-centric access point clustering
-- Full Spatial Reuse and Exclusive resource allocation
-- Conventional and learning-based resource scheduling
-- Multi-Armed Bandit-based optimization
-- Fairness-aware and QoS-aware resource management
-- Service-aware optimization for eMBB and URLLC
-- Infrastructure failure and disaster modeling
-- Monte Carlo experimentation and comparative evaluation
+**Ongoing development:** Centralized and distributed Deep Reinforcement Learning for adaptive radio resource management.
 
-Ongoing research investigates centralized and distributed
-Deep Reinforcement Learning for adaptive radio resource
-management.
+**Status:** Active research and development.  
+**Repository access:** Private academic research repository.
 
-**Status:** Active research and development.
+## Education
 
-**Access:** Private academic research repository.
+### University of L'Aquila, Italy
+**MSc in Telecommunications Engineering: Advanced Technologies and Services**  
+Track: **Next Generation Mobile Communications**  
+2024 – Present
+
+Academic focus: advanced wireless communications, software-defined networking, network algorithms and optimization, cloud architectures and services, ICT security, artificial intelligence, digital communications, and signal processing.
+
+### University of Aleppo, Syria
+**Master's Studies in Communication Engineering**  
+2021 – 2024  
+Coursework completed | Grade: 85.14/100  
+Thesis not completed; degree not awarded.
+
+### University of Aleppo, Syria
+**BSc in Electronic Engineering**  
+Specialization: Telecommunication Engineering  
+2015 – 2021 | Final Grade: 85.9/100
 
 ## Professional and Academic Experience
 
@@ -97,67 +123,31 @@ management.
 | Part-Time Lecturer in Telecommunications | University of Aleppo | Oct 2021 – Jul 2024 |
 | ICT Network Engineer | Rani Idlbi and Salim Najjar Company | Jan 2021 – Mar 2024 |
 
-My professional and academic experience includes wireless
-communications research, undergraduate laboratory teaching,
-network infrastructure management, network optimization,
-and scientific software development.
-
-#
-## Education
-
-### University of L'Aquila, Italy
-
-**MSc in Telecommunications Engineering:
-Advanced Technologies and Services**
-
-Curriculum: Networks and Services
-
-2024 – Present
-
-Academic and research focus:
-
-- Advanced and Software-Defined Networks
-- Wireless Communications
-- Network Algorithms and Optimization
-- Advanced ICT Security
-- Cloud Architectures and Services
-- Artificial Intelligence for Communication Networks
-- Digital Communications and Signal Processing
-- Next-Generation Network Architectures
-
-### University of Aleppo, Syria
-
-**Master's Studies in Communication Engineering**
-
-2021 – 2024
-
-Coursework completed | Grade: 85.14/100
-
-Thesis not completed; degree not awarded.
-
-### University of Aleppo, Syria
-
-**BSc in Electronic Engineering**
-
-Specialization: Telecommunication Engineering
-
-2015 – 2021 | Final Grade: 85.9/100
-
+Experience includes wireless communications research, undergraduate laboratory teaching, network infrastructure management, network optimization, and scientific software development.
 
 ## Technical Expertise
 
 | Domain | Technologies and Competencies |
 |---|---|
 | Programming | Python, MATLAB, C#, SQL |
-| Scientific Computing | NumPy, SciPy, Pandas |
-| Artificial Intelligence | Machine Learning, Neural Networks, Reinforcement Learning |
-| ML Frameworks | Scikit-learn, Keras fundamentals |
-| Wireless Communications | 5G/6G, Massive MIMO, Cell-Free architectures |
-| Network Engineering | TCP/IP, LAN/WAN, Routing, Switching, QoS |
-| Network Security | Access Control, Risk Assessment, Network Protection |
-| Simulation | MATLAB/Simulink, Python-based System-Level Simulation |
-| Scientific Visualization | Matplotlib, SciencePlots |
-| Development Tools | Git, GitHub, VS Code |
+| Scientific computing | NumPy, SciPy, Pandas |
+| Artificial intelligence | Machine learning, neural networks, reinforcement learning |
+| ML frameworks | scikit-learn, Keras fundamentals |
+| Wireless communications | 5G/6G, Massive MIMO, Cell-Free architectures |
+| Network engineering | TCP/IP, LAN/WAN, routing, switching, QoS |
+| Network security | Access control, risk assessment, network protection |
+| Modeling and simulation | MATLAB/Simulink, Python-based system-level simulation |
+| Scientific visualization | Matplotlib, SciencePlots |
+| Development tools | Git, GitHub, VS Code |
+
+## Research Methodology
+
+- Mathematical modeling and algorithm design
+- Scientific software development and reproducible experimentation
+- Dynamic system-level simulation and time-dependent performance analysis
+- Comparative algorithm assessment and statistical analysis
+- Monte Carlo simulation for broader simulator-based research
+- Scientific visualization and interpretation of results
 
 ## Selected Certifications and Training
 
@@ -173,31 +163,14 @@ Specialization: Telecommunication Engineering
 | Yonsei University | Wireless Communications for Everybody |
 | CPC Institute | C# and SQL Application Development |
 
-## Research Methodology
-
-- Mathematical modeling and algorithm design
-- Scientific software development
-- System-level performance evaluation
-- Monte Carlo simulation
-- Statistical analysis and scientific visualization
-- Comparative algorithm assessment
-- Reproducible research
-
 ## Academic Collaboration
 
-I am interested in academic collaborations and doctoral
-research opportunities in next-generation wireless
-communications, AI-driven networks, distributed intelligence,
-autonomous communication systems, and resilient network
-architectures.
+I am interested in academic collaborations and doctoral research opportunities in next-generation wireless communications, AI-driven networks, distributed intelligence, autonomous communication systems, and resilient network architectures.
 
-## Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/hassan-ghazal-b95557203)
-- [Networks and Services Laboratory](https://nslab.univaq.it/)
-- [University of L'Aquila](https://www.univaq.it/)
+For professional and academic inquiries, connect with me on [LinkedIn](https://www.linkedin.com/in/hassan-ghazal-b95557203).
 
 ---
 
-*Researching intelligent, autonomous, and resilient
-communication systems for the next generation of connectivity.*
+<p align="center">
+  <em>Researching intelligent, autonomous, and resilient communication systems for the next generation of connectivity.</em>
+</p>
