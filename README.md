@@ -42,9 +42,9 @@ My research focuses on next-generation wireless communications (5G/6G), AI-drive
 |---|---|
 | **Institution** | University of L'Aquila, Italy |
 | **Research Laboratory** | NSLab |
-| **Supervisor** | Alex Piccioni |
+| **Supervisor** | Prof. Alex Piccioni |
 | **Second Supervisor** | Prof. Andrea Marotta |
-| **Co-supervisor** | Roberto Valentini |
+| **Co-supervisor** | Prof. Roberto Valentini |
 | **Status** | Ongoing |
 | **Experimental Platform** | Custom-developed Dynamic Cell-Free Massive MIMO Simulator |
 
