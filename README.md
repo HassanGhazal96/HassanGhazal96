@@ -6,10 +6,11 @@
   University of L'Aquila, Italy
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hassan-ghazal-b95557203">LinkedIn</a> ·
-  <a href="https://nslab.univaq.it/">NSLab</a> ·
-  <a href="https://www.univaq.it/">University of L'Aquila</a>
+<p align="center">  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-ghazal-b95557203)
+[![ORCID](https://img.shields.io/badge/ORCID-64851D?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-4693-663X)
+[![NSLab](https://img.shields.io/badge/NSLab-244B78?style=flat-square)](https://nslab.univaq.it/)
+[![University](https://img.shields.io/badge/University_of_L'Aquila-454545?style=flat-square)](https://www.univaq.it/)
 </p>
 
 ---
