@@ -1,7 +1,7 @@
 <h1 align="center">Hassan Ghazal</h1>
 
 <p align="center">
-  <strong>Telecommunications Engineer · Researcher · AI-Driven Networks</strong><br>
+  <strong>Telecommunications Engineer · Researcher </strong><br>
   Networks and Services Laboratory (NSLab)<br>
   University of L'Aquila, Italy
 </p>
