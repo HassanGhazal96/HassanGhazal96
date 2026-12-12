@@ -155,21 +155,6 @@ my ORCID researcher profile.
 
 ---
 
-### Reliability-Aware AP Clustering for Disaster-Resilient Cell-Free Massive MIMO
-
-![Conference](https://img.shields.io/badge/IEEE-WF--PST_2026-00629B?style=flat-square)
-
-**Authors:** Alex Piccioni, **Hassan Ghazal**, Roberto Valentini, Andrea Marotta
-
-**Conference:** 2026 IEEE World Forum on Public Safety Technology (WF-PST)
-
-**Date and location:** September 23, 2026 — Boulder, Colorado, United States
-
-**Research contribution:**
-
-Investigation of reliability-aware access point clustering strategies for disaster-resilient Cell-Free Massive MIMO networks.
-
-The proposed approach prioritizes spatial diversity in user-centric serving clusters to improve connectivity under infrastructure failures, without requiring user location information.
 
 **Research focus:**
 
