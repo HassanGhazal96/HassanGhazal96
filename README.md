@@ -68,35 +68,90 @@ This research investigates distributed learning-based strategies for dynamically
 **Performance metrics:** SINR, spectral efficiency, throughput, BLER, fairness, QoS satisfaction, and AP resource utilization.
 
 
+
 ## Research Contributions & Awards
 
 ### Cell-Free Massive MIMO as a Resilient Radio Architecture for Disaster Scenarios
 
-![Award](https://img.shields.io/badge/Award-Best_Short_Paper-B8860B?style=flat-square)
-![Conference](https://img.shields.io/badge/Conference-ICT--DM_2026-244B78?style=flat-square)
+[![Award](https://img.shields.io/badge/Award-Best_Short_Paper-B8860B?style=flat-square)](https://nslab.univaq.it/news/best-short-paper-award-ictdm-2026)
+[![Conference](https://img.shields.io/badge/Conference-ICT--DM_2026-244B78?style=flat-square)](https://ict-dm.inria.fr/2026/index.html)
 
 **Authors:** Alex Piccioni, **Hassan Ghazal**, Roberto Valentini, Andrea Marotta
 
 **Conference:** 10th International Conference on Information and Communication Technologies for Disaster Management (ICT-DM 2026)
 
-**Date and location:** November 2026 — Zayed University, United Arab Emirates
+**Date and location:** November 9–11, 2026 — Zayed University, Dubai, United Arab Emirates
 
-**Research contribution:**
+#### Research Contribution
 
-Investigation of distributed wireless architectures for maintaining connectivity during disaster-induced infrastructure failures, with particular emphasis on Cell-Free Massive MIMO for public protection and disaster relief (PPDR).
+Investigation of distributed wireless network architectures for maintaining connectivity during disaster-induced infrastructure failures, with particular emphasis on Cell-Free Massive MIMO for Public Protection and Disaster Relief (PPDR).
 
-**Key research finding:**
+#### Key Research Finding
 
 Under the evaluated scenario with 80% infrastructure damage, Cell-Free Massive MIMO achieved at least four times the downlink throughput of a conventional cellular architecture using equivalent radio resources.
+
+#### Research Focus
+
+- Disaster-resilient wireless communication architectures
+- Distributed access point deployment
+- Infrastructure failure modeling
+- Network reliability and service continuity
+- System-level performance evaluation
+- Public safety and emergency communications
 
 **Recognition:** Best Short Paper Award — ICT-DM 2026 (co-recipient).
 
 **Status:** Presented by Alex Piccioni — conference proceedings publication pending.
 
-**Research support:** VITALITY Innovation Ecosystem.
+**Research Support:** VITALITY Innovation Ecosystem.
 
-[Official Award Announcement](https://nslab.univaq.it/news/best-short-paper-award-ictdm-2026) |
-[Research Announcement](https://nslab.univaq.it/news/ictdm-2026-cell-free-massive-mimo-disaster-scenarios)
+**Official References:**
+
+- [Best Short Paper Award Announcement](https://nslab.univaq.it/news/best-short-paper-award-ictdm-2026)
+- [NSLab Research Announcement](https://nslab.univaq.it/news/ictdm-2026-cell-free-massive-mimo-disaster-scenarios)
+- [Official ICT-DM 2026 Conference Website](https://ict-dm.inria.fr/2026/index.html)
+
+---
+
+### Reliability-Aware AP Clustering for Disaster-Resilient Cell-Free Massive MIMO
+
+[![Conference](https://img.shields.io/badge/IEEE-WF--PST_2026-00629B?style=flat-square)](https://easychair.org/smart-program/WF-PST26/bytalk-2026-09-23.html)
+
+**Authors:** Alex Piccioni, **Hassan Ghazal**, Roberto Valentini, Andrea Marotta
+
+**Conference:** 2026 IEEE World Forum on Public Safety Technology (WF-PST)
+
+**Date and location:** September 23, 2026 — Boulder, Colorado, United States
+
+#### Research Contribution
+
+Investigation of reliability-aware access point (AP) clustering strategies for disaster-resilient Cell-Free Massive MIMO networks.
+
+The proposed approach prioritizes spatial diversity in user-centric serving clusters to improve communication resilience under infrastructure failures, without requiring user location information.
+
+#### Research Focus
+
+- Reliability-aware access point clustering
+- User-centric Cell-Free Massive MIMO architectures
+- Spatial diversity and distributed connectivity
+- Intelligent radio resource management
+- Network resilience under infrastructure failures
+- Public safety communication systems
+
+**Status:** Presented by Alex Piccioni — conference proceedings publication pending.
+
+**Official References:**
+
+- [Official IEEE WF-PST 2026 Conference Programme](https://easychair.org/smart-program/WF-PST26/bytalk-2026-09-23.html)
+- [NSLab Research Announcement](https://nslab.univaq.it/news/september-2026-three-papers-one-workshop)
+
+---
+
+For additional information regarding my research contributions,
+academic affiliations, and scientific activities, please visit
+my ORCID researcher profile.
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--4693--663X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-4693-663X)
 
 ---
 
