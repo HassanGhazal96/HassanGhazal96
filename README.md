@@ -67,17 +67,72 @@ This research investigates distributed learning-based strategies for dynamically
 
 **Performance metrics:** SINR, spectral efficiency, throughput, BLER, fairness, QoS satisfaction, and AP resource utilization.
 
-## Research Contributions and Recognition
 
-### ICT-DM 2026 — Best Short Paper Award
+## Research Contributions & Awards
 
-Research on Cell-Free Massive MIMO as a resilient radio architecture for disaster scenarios. The research team received Best Short Paper recognition at the International Conference on Information and Communication Technologies for Disaster Management (ICT-DM 2026).
+### Cell-Free Massive MIMO as a Resilient Radio Architecture for Disaster Scenarios
 
-### IEEE WF-PST 2026
+![Award](https://img.shields.io/badge/Award-Best_Short_Paper-B8860B?style=flat-square)
+![Conference](https://img.shields.io/badge/Conference-ICT--DM_2026-244B78?style=flat-square)
 
-Research on reliability-aware access point clustering for disaster-resilient Cell-Free Massive MIMO networks.
+**Authors:** Alex Piccioni, **Hassan Ghazal**, Roberto Valentini, Andrea Marotta
 
-[Conference Programme](https://easychair.org/smart-program/WF-PST26/bytalk-2026-09-23.html)
+**Conference:** 10th International Conference on Information and Communication Technologies for Disaster Management (ICT-DM 2026)
+
+**Date and location:** November 2026 — Zayed University, United Arab Emirates
+
+**Research contribution:**
+
+Investigation of distributed wireless architectures for maintaining connectivity during disaster-induced infrastructure failures, with particular emphasis on Cell-Free Massive MIMO for public protection and disaster relief (PPDR).
+
+**Key research finding:**
+
+Under the evaluated scenario with 80% infrastructure damage, Cell-Free Massive MIMO achieved at least four times the downlink throughput of a conventional cellular architecture using equivalent radio resources.
+
+**Recognition:** Best Short Paper Award — ICT-DM 2026 (co-recipient).
+
+**Status:** Presented by Alex Piccioni — conference proceedings publication pending.
+
+**Research support:** VITALITY Innovation Ecosystem.
+
+[Official Award Announcement](https://nslab.univaq.it/news/best-short-paper-award-ictdm-2026) |
+[Research Announcement](https://nslab.univaq.it/news/ictdm-2026-cell-free-massive-mimo-disaster-scenarios)
+
+---
+
+### Reliability-Aware AP Clustering for Disaster-Resilient Cell-Free Massive MIMO
+
+![Conference](https://img.shields.io/badge/IEEE-WF--PST_2026-00629B?style=flat-square)
+
+**Authors:** Alex Piccioni, **Hassan Ghazal**, Roberto Valentini, Andrea Marotta
+
+**Conference:** 2026 IEEE World Forum on Public Safety Technology (WF-PST)
+
+**Date and location:** September 23, 2026 — Boulder, Colorado, United States
+
+**Research contribution:**
+
+Investigation of reliability-aware access point clustering strategies for disaster-resilient Cell-Free Massive MIMO networks.
+
+The proposed approach prioritizes spatial diversity in user-centric serving clusters to improve connectivity under infrastructure failures, without requiring user location information.
+
+**Research focus:**
+
+- Reliability-aware access point selection
+- User-centric Cell-Free Massive MIMO
+- Distributed wireless network architectures
+- Network resilience and public safety communications
+
+**Status:** Presented by Alex Piccioni — conference proceedings publication pending.
+
+[Official Conference Programme](https://easychair.org/smart-program/WF-PST26/bytalk-2026-09-23.html) |
+[NSLab Research Announcement](https://nslab.univaq.it/news/september-2026-three-papers-one-workshop)
+
+---
+
+For additional academic information, visit my
+[ORCID researcher profile](https://orcid.org/0009-0003-4693-663X).
+
 
 ## Research Projects
 
