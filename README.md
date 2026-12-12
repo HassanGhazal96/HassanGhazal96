@@ -156,24 +156,6 @@ my ORCID researcher profile.
 ---
 
 
-**Research focus:**
-
-- Reliability-aware access point selection
-- User-centric Cell-Free Massive MIMO
-- Distributed wireless network architectures
-- Network resilience and public safety communications
-
-**Status:** Presented by Alex Piccioni — conference proceedings publication pending.
-
-[Official Conference Programme](https://easychair.org/smart-program/WF-PST26/bytalk-2026-09-23.html) |
-[NSLab Research Announcement](https://nslab.univaq.it/news/september-2026-three-papers-one-workshop)
-
----
-
-For additional academic information, visit my
-[ORCID researcher profile](https://orcid.org/0009-0003-4693-663X).
-
-
 ## Research Projects
 
 ### Cell-Free Massive MIMO Research Simulator
